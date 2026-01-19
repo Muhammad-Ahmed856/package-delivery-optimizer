@@ -1,0 +1,9 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "graph-theory-project"
+version = "0.1.0"
+description = "Graph theory utilities and experiments (single-file project)."
+authors = [ { name = "Muhammad Ahmed" } ]
